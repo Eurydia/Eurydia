@@ -1,12 +1,15 @@
+import SchoolIcon from "@mui/icons-material/School";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import type { FC } from "react";
 import { BlogCard } from "#/components/blog/blog-card";
 import { ExternalLinkAnchor } from "#/components/ui/external-link-anchor";
+import Box from "@mui/material/Box";
 
 export const Project$Edu$StatViz: FC = () => {
   return (
     <BlogCard
+      icon={<SchoolIcon />}
       labelPrimary="Department of Mathematics, Ayutthaya Witthayalai School"
       labelSecondary={"June 2025\u{2013}August 2026"}
     >
@@ -22,14 +25,17 @@ export const Project$Edu$StatViz: FC = () => {
           Commissionwork
         </Typography>
         <Typography color="textSecondary">
-          A 1-variable descriptive statistic calculator designed to be an
-          educational tool that helps students on the topic of introduction to
-          statistics. This project includes a built-in step-by-step calculation
-          of each statistical measure.{" "}
+          Designed to help students of AYW in the Introduction to Statistics
+          course. We accomplish this by implementing a built-in step-by-step
+          calculation of each statistical measure as well as visualization for
+          visual learners. This way, students can see exactly how we compute and
+          what the outcome of each step looks like.
+        </Typography>
+        <Box>
           <ExternalLinkAnchor href="https://statviz.eurydia.work">
             See the work
           </ExternalLinkAnchor>
-        </Typography>
+        </Box>
       </Stack>
     </BlogCard>
   );

@@ -1,12 +1,13 @@
 import Paper from "@mui/material/Paper";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
-import type { FC, PropsWithChildren } from "react";
+import type { FC, PropsWithChildren, ReactNode } from "react";
 
 export const BlogCard: FC<
   PropsWithChildren<{
     labelSecondary?: string;
     labelPrimary?: string;
+    icon?: ReactNode;
   }>
 > = (props) => {
   return (
@@ -32,6 +33,7 @@ export const BlogCard: FC<
             justifyContent: "flex-end",
           }}
         >
+          {props.icon}
           <Stack spacing={0.5}>
             <Typography
               variant="caption"
